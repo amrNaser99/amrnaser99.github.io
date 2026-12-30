@@ -447,6 +447,30 @@ h2 {
   background: var(--surface);
 }
 
+.packages-section {
+  padding-bottom: var(--section-space);
+}
+
+.package-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+
+.package-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.package-card p {
+  margin-bottom: 1rem;
+}
+
+.package-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin-top: auto;
+}
+
 .project-logo {
   display: flex;
   height: 3.5rem;
@@ -462,6 +486,7 @@ h2 {
 }
 
 .project-card h4,
+.package-card h3,
 .archive-card h3,
 .timeline-item h3,
 .skill h3,
